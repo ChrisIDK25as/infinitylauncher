@@ -1,0 +1,16 @@
+:root {
+    --inf-bg-dark: #0d1117;
+    --inf-bg-main: #12171e;
+    --inf-bg-card: #182029;
+    --inf-border: #28323e;
+
+    --inf-mint: #6bd7af;
+    --inf-mint-glow: rgba(107, 215, 175, 0.22);
+    --inf-cyan: #45b8f0;
+    --inf-amber: #f0b45a;
+    --inf-red: #d75959;
+
+    --inf-text: #eef3f8;
+    --inf-text-muted: #8a99ad;
+    --inf-text-dim: #5c6b7e;
+}

@@ -1,0 +1,47 @@
+{
+  "name": "infinitylauncher",
+  "author": "Infinity Roleplay",
+  "version": "1.0.0",
+  "description": "Infinity Roleplay Launcher",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "manifest": "node generate-manifest.js",
+    "build": "electron-builder --win portable"
+  },
+  "dependencies": {
+    "proper-lockfile": "^4.1.2",
+    "unzipper": "^0.12.3"
+  },
+  "devDependencies": {
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "hu.infinityrp.launcher",
+    "productName": "Infinity Launcher",
+    "afterPack": "./build.js",
+    "files": [
+      "main.js",
+      "renderer.js",
+      "app.html",
+      "colors.css",
+      "font_Ubuntu.css",
+      "config.json",
+      "logo.png",
+      "icon.ico",
+      "splash.bmp",
+      "fonts/**/*"
+    ],
+    "win": {
+      "target": "portable",
+      "icon": "icon.ico",
+      "requestedExecutionLevel": "requireAdministrator",
+      "signAndEditExecutable": false
+    },
+    "portable": {
+      "artifactName": "InfinityLauncher.exe",
+      "splashImage": "splash.bmp"
+    }
+  }
+}

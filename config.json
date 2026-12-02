@@ -1,0 +1,12 @@
+{
+  "appName": "Infinity Launcher",
+  "brandTitle": "Infinity",
+  "brandHighlight": "Roleplay",
+  "dataDir": "C:\\ProgramData\\InfinityRP",
+  "targetExe": "InfinityRP.exe",
+  "launchArg": "infinitylauncher",
+  "manifestUrl": "https://github.com/YOUR_USER/infinity-launcher/releases/latest/download/files.json",
+  "devManifestUrl": "https://github.com/YOUR_USER/infinity-launcher/releases/download/dev/files.json",
+  "filesBaseUrl": "https://github.com/YOUR_USER/infinity-launcher/releases/latest/download",
+  "devFilesBaseUrl": "https://github.com/YOUR_USER/infinity-launcher/releases/download/dev"
+}

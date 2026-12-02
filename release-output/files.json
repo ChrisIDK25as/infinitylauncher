@@ -1,0 +1,14 @@
+{
+  "status": "ok",
+  "version": "1.0.0",
+  "generatedAt": "2026-12-02T12:00:00.000Z",
+  "files": [
+    {
+      "path": "InfinityRP.exe",
+      "sha256": "REPLACE_WITH_SHA256_OR_RUN_GENERATE_MANIFEST",
+      "id": "infinityrp.exe",
+      "size": 0,
+      "url": "https://github.com/YOUR_USER/infinity-launcher/releases/latest/download/infinityrp.exe.zip"
+    }
+  ]
+}
